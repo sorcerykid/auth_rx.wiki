@@ -1,4 +1,4 @@
-# Auth Redux Wiki
+# Contents
 
 1. [Basic Database Import](Basic-Database-Import)
 2. [Auth Redux vs SQLite3](Auth_Redux-vs-SQLite3)
