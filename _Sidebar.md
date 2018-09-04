@@ -1,7 +1,7 @@
 # Contents
 
 1. [Basic Database Import](Basic-Database-Import)
-2. [Auth Redux vs SQLite3](Auth_Redux-vs-SQLite3)
+2. [Auth Redux vs SQLite3](Auth-Redux-vs-SQLite3)
 3. [Advanced Database Import](Advanced-Database-Import)
 4. [Working with Rulesets](Working-with-Rulesets)
 5. [Command-Line Analytics Script](Command-Line-Analytics-Script)
